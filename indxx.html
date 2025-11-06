@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="utsstyle.css">
+     <link rel="shortcut icon" href="uts/favi.jpg" type="image/x-icon">
+</head>
+<body>
+     <header>
+        <nav class="navbar">
+            <div class="logo">Fore<span>Coffee</span></div>
+            <ul class="nav-links">
+                <li><a href="indxx.html">Home</a></li>
+                <li><a href="menuuts.html">Menu</a></li>
+                <li><a href="utsabout.html">About</a></li>
+                <li><a href="kontakuts.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <h1>Grind The  Essentials</h1>
+            <p>Dibuat dari biji kopi Indonesia pilihan untuk pengalaman minum kopi terbaik setiap hari</p>
+        </div>
+    </header>
+
+    <section class="menu">
+        <h2>Our Favorites</h2>
+        <div class="menu-items">
+            <div class="card">
+                <img src="uts/Butterscoth Iced.jpg" alt="Latte">
+                <h3>Iced Butterscoth Seasalt Latte</h3>
+                <p>Rp,33.000</p>
+                <p>Perpaduan butterscotch dan espresso house blend dengan topping cream sea salt yang lembut di atasnya</p>
+            </div>
+            <div class="card">
+                <img src="uts/pandan.jpg" alt="pandan">
+                <h3>Iced Pandan Latte</h3>
+                <p>Rp,29.000</p>
+                <p>Latte dengan rasa dan aroma unik dari ekstrak pandan alami khas Fore Coffee</p>
+            </div>
+            <div class="card">
+                <img src="uts/berry manuka.jpg" alt="berry manuka">
+                <h3>Berry Manuka Americano</h3>
+                <p>Rp,31.000</p>
+                <p>Perpaduan rasa Stroberi dan Manuka dengan Classic Blend Fore yang menyegarkan</p>
+            </div>
+        </div>
+
+         <center>
+            <div>
+        <h2>Jakarta, Indonesia</h2>
+        <span id="Jakarta"></span>
+            </div>
+
+  <script>
+        function updatetime() {
+            let now = new Date ();
+            document.getElementById("Jakarta").innerText = now.toLocaleTimeString("id-ID", {timeZone: "Asia/Jakarta"});
+        } 
+        setInterval(updatetime, 1000);
+        updatetime ();
+    </script></center>
+    </section>
+
+    <footer>
+        <center><p>© 2025 The Coffee was made with love. By Acaca</p></center>
+    </footer>
+    
+</body>
+</html>
